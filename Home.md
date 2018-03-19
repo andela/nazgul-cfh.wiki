@@ -1,1 +1,1 @@
-Welcome to the boromir-cfh wiki!
+Welcome to the nazgul-cfh wiki!
